@@ -1,5 +1,14 @@
-# Artifacts (local-only outputs)
-artifacts/
+# Artifacts — ignore heavy/personal subfolders, keep specific ones
+artifacts/text_raw/
+artifacts/text_clean/
+artifacts/section_summaries/
+
+# chunks folder — keep folder, ignore contents
+artifacts/chunks/*.jsonl
+
+# micro_summaries folder — keep folder, ignore contents
+artifacts/micro_summaries/*.jsonl
+
 
 # PDFs (copyright)
 *.pdf

@@ -4,30 +4,30 @@
 
 ## 📈 Results (Final)
 
-### Retrieval Metrics — 40 queries, 25 books
+### Retrieval Metrics — 60 queries, 50 books
 
 | Metric | Top-K | MMR |
 |--------|-------|-----|
-| **Recall@5** | **0.875** | 0.863 |
-| **Recall@10** | **0.942** | 0.913 |
-| **MRR** | 0.846 | **0.860** |
+| **Recall@5** | **0.877** | 0.863 |
+| **Recall@10** | **0.925** | 0.886 |
+| **MRR** | **0.784** | 0.779 |
 
 ### A/B: Embedding Model Comparison
 
 | Model | Recall@5 | Recall@10 | MRR |
 |-------|----------|-----------|-----|
-| MiniLM-L12 (baseline) | 0.758 | 0.921 | 0.726 |
-| **multilingual-E5-large** | **0.875** | **0.942** | **0.846** |
-| Δ improvement | **+11.7%** | **+2.1%** | **+12.0%** |
+| MiniLM-L12 (baseline) | 0.755 | 0.831 | 0.673 |
+| **multilingual-E5-large** | **0.877** | **0.925** | **0.784** |
+| Δ improvement | **+12.2%** | **+9.4%** | **+11.1%** |
 
 ### Recall@5 by Category
 
 | Category | Recall@5 | MRR |
 |----------|----------|-----|
-| biography, business, communication, habits | 1.00 | 1.00 |
-| finance, psychology, productivity | 0.85–1.00 | 0.80–1.00 |
-| philosophy (3 Atlant parts compete) | 0.78 | 0.56 |
-| self-help (7 similar books) | 0.63 | 0.56 |
+| biography, business, communication, habits, finance | 1.00 | 1.00 |
+| self-help, psychology, productivity | 0.80–0.92 | 0.71–0.78 |
+| philosophy (Атлант parts compete) | 0.67 | 0.32 |
+| influence (abstract query) | 0.00 | 0.00 |
 
 ---
 
@@ -35,7 +35,7 @@
 
 ```
 User Query → E5-large Embedding → FAISS Retrieval (Top-K / MMR)
-           → BookCards Context → LLM (Gemini / GPT-4o-mini)
+           → BookCards Context → LLM (GPT-4o-mini / Gemini)
            → Grounded Recommendation with Evidence
 ```
 
@@ -59,27 +59,31 @@ User Query → E5-large Embedding → FAISS Retrieval (Top-K / MMR)
 ### 1. Setup
 ```bash
 # Clone & install
-git clone <repo-url> && cd book-rag-assistant
+git clone https://github.com/Merey27/nlp-rag-book-recommender.git
+cd nlp-rag-book-recommender
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 
 # Configure API key
-cp .env.example .env
-# Edit .env: add GOOGLE_API_KEY or OPENAI_API_KEY
+echo "OPENAI_API_KEY=your_key_here" > .env
+# or: echo "GOOGLE_API_KEY=your_key_here" > .env
 ```
 
 ### 2. Add PDFs
 ```bash
 mkdir -p local_pdfs
-# Copy PDFs matching filenames in books_registry.csv
+# Copy your PDFs matching filenames in books_registry.csv
 ```
 
 ### 3. Run Pipeline
 ```bash
-# All 25 books (with parallel summarization)
-python -m pipeline.run_all --books 1 2 3 ... 25
+# All 50 books
+python -m pipeline.run_all --books $(seq 1 50 | tr '\n' ' ')
 
-# Or step-by-step
+# Or specific books
+python -m pipeline.run_all --books 1 2 3
+
+# Step-by-step
 python -m pipeline.extract
 python -m pipeline.clean
 python -m pipeline.chunk
@@ -100,7 +104,10 @@ python -m eval.evaluate
 # A/B: compare embedding models
 python -m eval.ab_embeddings
 
-# Generate charts for report
+# Diversity: Top-K vs MMR
+python -m eval.diversity_analysis
+
+# Generate all charts
 python -m eval.plot_results
 ```
 
@@ -122,15 +129,22 @@ python -m eval.plot_results
 │   └── run_all.py          # Master pipeline runner
 ├── prompts/                # LLM prompt templates (baseline / improved)
 ├── eval/
-│   ├── queries.csv         # 40 test queries with gold book IDs
+│   ├── queries.csv         # 60 test queries with gold book IDs
 │   ├── evaluate.py         # Recall@K, MRR, Top-K vs MMR
 │   ├── ab_embeddings.py    # A/B embedding model comparison
+│   ├── diversity_analysis.py # ILS + unique genres: Top-K vs MMR
 │   └── plot_results.py     # Generate evaluation charts
 ├── results/
 │   ├── figures/            # Charts (PNG)
 │   ├── ab_embeddings.json  # A/B test results
+│   ├── retrieval_evaluation.json
 │   └── metrics_per_query.csv
-├── books_registry.csv      # 25 books metadata
+├── artifacts/
+│   ├── bookcards.json      # 50 BookCards (GPT-4o-mini generated)
+│   ├── index/              # FAISS index (dim=1024, 50 vectors)
+│   ├── chunks/             # Chunked texts (gitignored)
+│   └── micro_summaries/    # Per-chunk summaries (gitignored)
+├── books_registry.csv      # 50 books metadata
 ├── requirements.txt
 └── .gitignore
 ```
@@ -143,6 +157,7 @@ python -m eval.plot_results
 |--------|-------------|
 | **Recall@K** | Fraction of relevant books found in top-K results |
 | **MRR** | Mean Reciprocal Rank — how high the first relevant book ranks |
+| **ILS** | Intra-List Similarity — diversity within the retrieved list (↓ = more diverse) |
 | **Groundedness** | Manual: is the answer supported by actual BookCard evidence? |
 
 **Configurations compared:**
@@ -154,14 +169,14 @@ python -m eval.plot_results
 
 ## 📖 Dataset
 
-**25 Russian non-fiction books** across 7+ genres:
+**50 Russian non-fiction books** across 10+ genres:
 - Self-help, Psychology, Business, Finance, Management, Philosophy, Biography
-- Notable: Батырев trilogy (3 books), Айн Рэнд trilogy (Atlas Shrugged parts 1-3), Брэнсон (2 books)
+- Notable: Батырев trilogy, Айн Рэнд trilogy, Брэнсон (2 books), Кийосаки (3 books), Трейси (5 books)
 
 ## 🔑 Requirements
 
 - Python 3.11+
-- Google Gemini API key **or** OpenAI API key
+- OpenAI API key **or** Google Gemini API key
 - Russian PDF books (not included, copyright)
 - ~3GB disk for `multilingual-E5-large` model cache
 

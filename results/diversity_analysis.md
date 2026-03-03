@@ -1,5 +1,5 @@
 # MMR Diversity Analysis
-## Top-K vs MMR — Relevance & Diversity (40 queries, E5-large, k=10)
+## Top-K vs MMR — Relevance & Diversity (60 queries, E5-large, k=10)
 
 ---
 

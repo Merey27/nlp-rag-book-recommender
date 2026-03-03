@@ -106,8 +106,9 @@ def main():
 
     avg = lambda lst: round(float(np.mean(lst)), 4)
 
+    n_queries = len(queries_df)
     print("\n" + "="*60)
-    print("  Top-K vs MMR: Relevance & Diversity (40 queries)")
+    print(f"  Top-K vs MMR: Relevance & Diversity ({n_queries} queries)")
     print("="*60)
     print(f"  {'Metric':<30} {'Top-K':>8} {'MMR':>8} {'Δ':>8}")
     print("  " + "-"*56)
@@ -184,7 +185,7 @@ def main():
 
     # ── Save markdown report ─────────────────────────────────────────
     md = f"""# MMR Diversity Analysis
-## Top-K vs MMR — Relevance & Diversity (40 queries, E5-large, k=10)
+## Top-K vs MMR — Relevance & Diversity ({n_queries} queries, E5-large, k=10)
 
 ---
 

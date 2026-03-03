@@ -176,7 +176,7 @@ def plot_recall_curve(df):
     ax.set_xticks(ks)
     ax.set_xlabel("K", fontsize=11)
     ax.set_ylabel("Recall@K", fontsize=11)
-    ax.set_title("Recall@K Curve (E5-large, Top-K, 40 queries)", fontsize=13, fontweight="bold")
+    ax.set_title(f"Recall@K Curve (E5-large, Top-K, {len(df)} queries)", fontsize=13, fontweight="bold")
     ax.set_ylim(0, 1.1)
 
     plt.tight_layout()
@@ -200,7 +200,8 @@ def plot_ab_comparison():
     ax.set_xticks(x)
     ax.set_xticklabels(metrics, fontsize=11)
     ax.set_ylabel("Score", fontsize=11)
-    ax.set_title("A/B: MiniLM vs multilingual-E5-large (40 queries)", fontsize=13, fontweight="bold")
+    n = ab.get("n_queries", ab.get("MiniLM", {}).get("n_queries", "?"))
+    ax.set_title(f"A/B: MiniLM vs multilingual-E5-large ({n} queries)", fontsize=13, fontweight="bold")
     ax.legend(fontsize=10)
     ax.set_ylim(0.5, 1.05)
 
