@@ -1,0 +1,3118 @@
+{
+  "top_k": {
+    "summary": {
+      "Recall@5": 0.8772222222222222,
+      "Recall@10": 0.925,
+      "MRR": 0.7843518518518519,
+      "num_queries": 60
+    },
+    "per_query": [
+      {
+        "query_id": "q01",
+        "query": "Хочу книгу про саморазвитие и личностный рост",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "1",
+          "38",
+          "7",
+          "17",
+          "21",
+          "24",
+          "44",
+          "18",
+          "49",
+          "39"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "self-help",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q02",
+        "query": "Книга о том как найти смысл и цель в жизни",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "38",
+          "1",
+          "40",
+          "31",
+          "21",
+          "10",
+          "7",
+          "18",
+          "13",
+          "49"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.5,
+        "category": "meaning",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q03",
+        "query": "Хочу читать про духовный путь монаха",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "1",
+          "38",
+          "6",
+          "18",
+          "39",
+          "21",
+          "35",
+          "17",
+          "4",
+          "7"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "spirituality",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q04",
+        "query": "Книга про внутренние перемены и трансформацию личности",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "1",
+          "38",
+          "21",
+          "7",
+          "50",
+          "44",
+          "24",
+          "15",
+          "33",
+          "11"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "self-help",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q05",
+        "query": "Что почитать про мудрость и философию жизни",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "31",
+          "18",
+          "1",
+          "21",
+          "39",
+          "38",
+          "14",
+          "10",
+          "40",
+          "12"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "category": "philosophy",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q06",
+        "query": "Хочу книгу про управление временем и продуктивность",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "43",
+          "5",
+          "44",
+          "48",
+          "16",
+          "13",
+          "49",
+          "31",
+          "40",
+          "39"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.5,
+        "category": "productivity",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q07",
+        "query": "Ищу книгу о том как работать меньше но эффективнее",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "5",
+          "21",
+          "44",
+          "48",
+          "43",
+          "13",
+          "49",
+          "16",
+          "35",
+          "31"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "productivity",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q08",
+        "query": "Книга про удалённую работу и свободный образ жизни",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "44",
+          "35",
+          "5",
+          "10",
+          "21",
+          "1",
+          "31",
+          "11",
+          "6",
+          "20"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "category": "lifestyle",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q09",
+        "query": "Хочу научиться автоматизировать работу и освободить время",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "44",
+          "5",
+          "43",
+          "35",
+          "21",
+          "12",
+          "17",
+          "10",
+          "48",
+          "1"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.5,
+        "category": "productivity",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q10",
+        "query": "Книга для предпринимателя который хочет работать меньше",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "5",
+          "21",
+          "35",
+          "39",
+          "29",
+          "10",
+          "1",
+          "44",
+          "6",
+          "17"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q11",
+        "query": "Хочу книгу про психологию влияния и убеждения",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "25",
+          "15",
+          "38",
+          "14",
+          "18",
+          "40",
+          "28",
+          "50",
+          "23",
+          "13"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q12",
+        "query": "Книга о том как люди принимают решения под влиянием других",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "25",
+          "15",
+          "14",
+          "40",
+          "4",
+          "8",
+          "1",
+          "16",
+          "9",
+          "39"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q13",
+        "query": "Ищу книгу про маркетинг и методы воздействия на покупателей",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "25",
+          "15",
+          "6",
+          "18",
+          "23",
+          "38",
+          "14",
+          "27",
+          "31",
+          "20"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "marketing",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q14",
+        "query": "Хочу понять почему люди соглашаются на что угодно",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "10",
+          "33",
+          "14",
+          "21",
+          "23",
+          "38",
+          "39",
+          "8",
+          "25",
+          "4"
+        ],
+        "recall@5": 0.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.1111111111111111,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q15",
+        "query": "Книга про социальное давление и принципы согласия",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "25",
+          "15",
+          "40",
+          "38",
+          "50",
+          "44",
+          "18",
+          "30",
+          "31",
+          "39"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "social",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q16",
+        "query": "Хочу что-то про продуктивность или влияние",
+        "gold_ids": [
+          "5",
+          "25"
+        ],
+        "retrieved_ids": [
+          "13",
+          "31",
+          "49",
+          "44",
+          "48",
+          "40",
+          "20",
+          "25",
+          "18",
+          "16"
+        ],
+        "recall@5": 0.0,
+        "recall@10": 0.5,
+        "reciprocal_rank": 0.125,
+        "category": "mixed",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q17",
+        "query": "Книга которая изменит мировоззрение и подход к жизни",
+        "gold_ids": [
+          "1",
+          "5"
+        ],
+        "retrieved_ids": [
+          "38",
+          "1",
+          "31",
+          "21",
+          "14",
+          "10",
+          "15",
+          "18",
+          "50",
+          "4"
+        ],
+        "recall@5": 0.5,
+        "recall@10": 0.5,
+        "reciprocal_rank": 0.5,
+        "category": "mixed",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q18",
+        "query": "Что почитать человеку который хочет изменить свою жизнь",
+        "gold_ids": [
+          "1",
+          "5"
+        ],
+        "retrieved_ids": [
+          "21",
+          "1",
+          "38",
+          "7",
+          "40",
+          "14",
+          "44",
+          "2",
+          "13",
+          "47"
+        ],
+        "recall@5": 0.5,
+        "recall@10": 0.5,
+        "reciprocal_rank": 0.5,
+        "category": "self-help",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q19",
+        "query": "Книга про психологию успеха и достижения целей",
+        "gold_ids": [
+          "1",
+          "25"
+        ],
+        "retrieved_ids": [
+          "49",
+          "38",
+          "18",
+          "13",
+          "47",
+          "50",
+          "44",
+          "40",
+          "15",
+          "48"
+        ],
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "reciprocal_rank": 0.0,
+        "category": "psychology",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q20",
+        "query": "Хочу книгу про убеждение и достижение результата",
+        "gold_ids": [
+          "5",
+          "25"
+        ],
+        "retrieved_ids": [
+          "38",
+          "18",
+          "15",
+          "49",
+          "14",
+          "13",
+          "40",
+          "31",
+          "10",
+          "47"
+        ],
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "reciprocal_rank": 0.0,
+        "category": "influence",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q21",
+        "query": "Хочу выработать полезные утренние привычки",
+        "gold_ids": [
+          "2"
+        ],
+        "retrieved_ids": [
+          "2",
+          "13",
+          "44",
+          "48",
+          "21",
+          "47",
+          "16",
+          "14",
+          "43",
+          "7"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "habits",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q22",
+        "query": "Книга про ритуалы и распорядок дня успешных людей",
+        "gold_ids": [
+          "2"
+        ],
+        "retrieved_ids": [
+          "2",
+          "47",
+          "48",
+          "18",
+          "44",
+          "39",
+          "43",
+          "10",
+          "16",
+          "1"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "habits",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q23",
+        "query": "Что почитать про биографию финансового мошенника",
+        "gold_ids": [
+          "3"
+        ],
+        "retrieved_ids": [
+          "3",
+          "12",
+          "35",
+          "34",
+          "14",
+          "11",
+          "6",
+          "18",
+          "1",
+          "39"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q24",
+        "query": "История успеха и падения человека с Уолл-стрит",
+        "gold_ids": [
+          "3"
+        ],
+        "retrieved_ids": [
+          "3",
+          "18",
+          "27",
+          "39",
+          "20",
+          "6",
+          "31",
+          "1",
+          "11",
+          "35"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q25",
+        "query": "Философский роман про свободу и капитализм",
+        "gold_ids": [
+          "4",
+          "8",
+          "9"
+        ],
+        "retrieved_ids": [
+          "35",
+          "9",
+          "4",
+          "1",
+          "8",
+          "18",
+          "31",
+          "6",
+          "39",
+          "34"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.5,
+        "category": "philosophy",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q26",
+        "query": "Книга про объективизм и индивидуализм",
+        "gold_ids": [
+          "4",
+          "8",
+          "9"
+        ],
+        "retrieved_ids": [
+          "21",
+          "38",
+          "7",
+          "50",
+          "1",
+          "13",
+          "17",
+          "4",
+          "44",
+          "33"
+        ],
+        "recall@5": 0.0,
+        "recall@10": 0.3333333333333333,
+        "reciprocal_rank": 0.125,
+        "category": "philosophy",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q27",
+        "query": "История создания известного спортивного бренда",
+        "gold_ids": [
+          "6"
+        ],
+        "retrieved_ids": [
+          "19",
+          "27",
+          "20",
+          "6",
+          "1",
+          "11",
+          "39",
+          "37",
+          "18",
+          "26"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.25,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q28",
+        "query": "Биография основателя Nike про путь предпринимателя",
+        "gold_ids": [
+          "6"
+        ],
+        "retrieved_ids": [
+          "6",
+          "11",
+          "29",
+          "39",
+          "19",
+          "27",
+          "10",
+          "35",
+          "31",
+          "37"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q29",
+        "query": "Хочу книгу которая поможет стать лучшей версией себя",
+        "gold_ids": [
+          "7",
+          "21"
+        ],
+        "retrieved_ids": [
+          "7",
+          "21",
+          "1",
+          "38",
+          "17",
+          "44",
+          "49",
+          "24",
+          "16",
+          "40"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "self-help",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q30",
+        "query": "Книга про мотивацию и преодоление себя",
+        "gold_ids": [
+          "7",
+          "10"
+        ],
+        "retrieved_ids": [
+          "21",
+          "7",
+          "40",
+          "38",
+          "44",
+          "50",
+          "10",
+          "17",
+          "1",
+          "47"
+        ],
+        "recall@5": 0.5,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.5,
+        "category": "motivation",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q31",
+        "query": "Что почитать про личные финансы и управление деньгами",
+        "gold_ids": [
+          "12",
+          "18"
+        ],
+        "retrieved_ids": [
+          "12",
+          "35",
+          "14",
+          "18",
+          "34",
+          "17",
+          "41",
+          "21",
+          "39",
+          "1"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "finance",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q32",
+        "query": "Хочу книгу про финансовое мышление богатых людей",
+        "gold_ids": [
+          "14",
+          "18"
+        ],
+        "retrieved_ids": [
+          "14",
+          "18",
+          "41",
+          "34",
+          "35",
+          "12",
+          "1",
+          "37",
+          "39",
+          "3"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "finance",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q33",
+        "query": "Книга Ричарда Брэнсона про бизнес и предпринимательство",
+        "gold_ids": [
+          "10",
+          "11"
+        ],
+        "retrieved_ids": [
+          "10",
+          "11",
+          "29",
+          "39",
+          "17",
+          "31",
+          "18",
+          "42",
+          "35",
+          "49"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q34",
+        "query": "Биография Брэнсона и история Virgin",
+        "gold_ids": [
+          "10",
+          "11"
+        ],
+        "retrieved_ids": [
+          "11",
+          "10",
+          "31",
+          "1",
+          "3",
+          "19",
+          "44",
+          "50",
+          "49",
+          "18"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q35",
+        "query": "Как научиться общаться и располагать людей к себе",
+        "gold_ids": [
+          "15"
+        ],
+        "retrieved_ids": [
+          "15",
+          "21",
+          "50",
+          "25",
+          "18",
+          "16",
+          "44",
+          "14",
+          "38",
+          "7"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "communication",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q36",
+        "query": "Книга Карнеги про дружбу и взаимоотношения",
+        "gold_ids": [
+          "15"
+        ],
+        "retrieved_ids": [
+          "15",
+          "50",
+          "1",
+          "39",
+          "31",
+          "30",
+          "25",
+          "10",
+          "38",
+          "11"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "communication",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q37",
+        "query": "Навыки эффективного человека и личная эффективность",
+        "gold_ids": [
+          "13",
+          "16"
+        ],
+        "retrieved_ids": [
+          "16",
+          "44",
+          "13",
+          "48",
+          "49",
+          "43",
+          "7",
+          "40",
+          "47",
+          "21"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "productivity",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q38",
+        "query": "Книга про менеджмент и управление командой",
+        "gold_ids": [
+          "20",
+          "22"
+        ],
+        "retrieved_ids": [
+          "20",
+          "36",
+          "39",
+          "22",
+          "18",
+          "10",
+          "13",
+          "17",
+          "44",
+          "26"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "management",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q39",
+        "query": "Хочу книгу про продажи и работу с клиентами",
+        "gold_ids": [
+          "23"
+        ],
+        "retrieved_ids": [
+          "23",
+          "6",
+          "29",
+          "10",
+          "42",
+          "39",
+          "1",
+          "15",
+          "17",
+          "27"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "sales",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q40",
+        "query": "Книга Батырева про опыт менеджера или продавца",
+        "gold_ids": [
+          "22",
+          "23",
+          "24"
+        ],
+        "retrieved_ids": [
+          "23",
+          "22",
+          "36",
+          "6",
+          "24",
+          "17",
+          "29",
+          "1",
+          "39",
+          "11"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "management",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q41",
+        "query": "Хочу книгу про стратегию бизнеса и создание нового рынка",
+        "gold_ids": [
+          "26"
+        ],
+        "retrieved_ids": [
+          "26",
+          "29",
+          "10",
+          "17",
+          "18",
+          "31",
+          "39",
+          "27",
+          "20",
+          "6"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q42",
+        "query": "Как компании уходят от конкуренции и создают свою нишу",
+        "gold_ids": [
+          "26"
+        ],
+        "retrieved_ids": [
+          "26",
+          "11",
+          "44",
+          "20",
+          "19",
+          "21",
+          "10",
+          "6",
+          "29",
+          "39"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q43",
+        "query": "Биография Сэма Уолтона и история создания Walmart",
+        "gold_ids": [
+          "27"
+        ],
+        "retrieved_ids": [
+          "27",
+          "3",
+          "19",
+          "18",
+          "10",
+          "7",
+          "6",
+          "31",
+          "4",
+          "11"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q44",
+        "query": "Книга про розничную торговлю и успех американского бизнеса",
+        "gold_ids": [
+          "27"
+        ],
+        "retrieved_ids": [
+          "27",
+          "6",
+          "29",
+          "20",
+          "39",
+          "10",
+          "31",
+          "11",
+          "17",
+          "41"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q45",
+        "query": "Хочу книгу про привязанность и детскую психологию",
+        "gold_ids": [
+          "28"
+        ],
+        "retrieved_ids": [
+          "38",
+          "28",
+          "30",
+          "32",
+          "50",
+          "25",
+          "15",
+          "1",
+          "34",
+          "18"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.5,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q46",
+        "query": "Книга Петрановской про воспитание и отношения с детьми",
+        "gold_ids": [
+          "28"
+        ],
+        "retrieved_ids": [
+          "28",
+          "38",
+          "15",
+          "50",
+          "30",
+          "32",
+          "10",
+          "1",
+          "23",
+          "40"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q47",
+        "query": "Хочу книгу про построение системного бизнеса",
+        "gold_ids": [
+          "29"
+        ],
+        "retrieved_ids": [
+          "29",
+          "20",
+          "17",
+          "39",
+          "35",
+          "27",
+          "6",
+          "42",
+          "1",
+          "31"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "management",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q48",
+        "query": "Как выстроить бизнес-процессы и управлять компанией",
+        "gold_ids": [
+          "29"
+        ],
+        "retrieved_ids": [
+          "20",
+          "10",
+          "29",
+          "26",
+          "27",
+          "44",
+          "39",
+          "36",
+          "48",
+          "17"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "category": "management",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q49",
+        "query": "Книга про отношения мужчин и женщин и психологию пары",
+        "gold_ids": [
+          "30",
+          "32"
+        ],
+        "retrieved_ids": [
+          "30",
+          "32",
+          "38",
+          "28",
+          "25",
+          "15",
+          "1",
+          "50",
+          "39",
+          "18"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q50",
+        "query": "Хочу понять разницу в мышлении мужчин и женщин",
+        "gold_ids": [
+          "30"
+        ],
+        "retrieved_ids": [
+          "30",
+          "18",
+          "14",
+          "38",
+          "32",
+          "35",
+          "37",
+          "8",
+          "50",
+          "21"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q51",
+        "query": "Биография Генри Форда и история автомобильной промышленности",
+        "gold_ids": [
+          "31"
+        ],
+        "retrieved_ids": [
+          "31",
+          "11",
+          "1",
+          "19",
+          "10",
+          "4",
+          "3",
+          "27",
+          "9",
+          "6"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q52",
+        "query": "Книга про промышленность и философию труда от великого предпринимателя",
+        "gold_ids": [
+          "31"
+        ],
+        "retrieved_ids": [
+          "31",
+          "6",
+          "20",
+          "10",
+          "29",
+          "39",
+          "18",
+          "27",
+          "1",
+          "11"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q53",
+        "query": "Хочу книгу про силу подсознания и позитивное мышление",
+        "gold_ids": [
+          "33"
+        ],
+        "retrieved_ids": [
+          "33",
+          "18",
+          "40",
+          "38",
+          "50",
+          "14",
+          "1",
+          "13",
+          "21",
+          "7"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "self-help",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q54",
+        "query": "Как использовать силу мысли для достижения целей",
+        "gold_ids": [
+          "33"
+        ],
+        "retrieved_ids": [
+          "40",
+          "18",
+          "14",
+          "13",
+          "33",
+          "49",
+          "44",
+          "15",
+          "37",
+          "50"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.2,
+        "category": "self-help",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q55",
+        "query": "Книга Кийосаки про инвестиции и финансовую свободу",
+        "gold_ids": [
+          "34",
+          "35",
+          "39"
+        ],
+        "retrieved_ids": [
+          "35",
+          "34",
+          "39",
+          "12",
+          "18",
+          "17",
+          "3",
+          "21",
+          "1",
+          "31"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "finance",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q56",
+        "query": "Хочу понять разницу между активами и пассивами в личных финансах",
+        "gold_ids": [
+          "34",
+          "35"
+        ],
+        "retrieved_ids": [
+          "35",
+          "34",
+          "12",
+          "18",
+          "14",
+          "21",
+          "16",
+          "39",
+          "13",
+          "49"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "finance",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q57",
+        "query": "Книга про силу воли и самоконтроль",
+        "gold_ids": [
+          "40"
+        ],
+        "retrieved_ids": [
+          "40",
+          "38",
+          "7",
+          "18",
+          "21",
+          "50",
+          "13",
+          "1",
+          "44",
+          "39"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q58",
+        "query": "Как развить дисциплину и управлять своими желаниями",
+        "gold_ids": [
+          "40"
+        ],
+        "retrieved_ids": [
+          "40",
+          "18",
+          "38",
+          "47",
+          "13",
+          "21",
+          "48",
+          "10",
+          "44",
+          "7"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q59",
+        "query": "Хочу книгу Трейси про управление временем и эффективность",
+        "gold_ids": [
+          "43",
+          "44",
+          "48",
+          "49",
+          "50"
+        ],
+        "retrieved_ids": [
+          "43",
+          "48",
+          "44",
+          "49",
+          "5",
+          "16",
+          "50",
+          "10",
+          "13",
+          "31"
+        ],
+        "recall@5": 0.8,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "productivity",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q60",
+        "query": "Как перестать откладывать дела и начать действовать",
+        "gold_ids": [
+          "44",
+          "48",
+          "50"
+        ],
+        "retrieved_ids": [
+          "10",
+          "13",
+          "47",
+          "44",
+          "21",
+          "39",
+          "20",
+          "5",
+          "2",
+          "48"
+        ],
+        "recall@5": 0.3333333333333333,
+        "recall@10": 0.6666666666666666,
+        "reciprocal_rank": 0.25,
+        "category": "productivity",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  "mmr": {
+    "summary": {
+      "Recall@5": 0.8633333333333333,
+      "Recall@10": 0.8855555555555555,
+      "MRR": 0.7790277777777778,
+      "num_queries": 60
+    },
+    "per_query": [
+      {
+        "query_id": "q01",
+        "query": "Хочу книгу про саморазвитие и личностный рост",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "1",
+          "38",
+          "7",
+          "17",
+          "24",
+          "21",
+          "18",
+          "44",
+          "33",
+          "39"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "self-help",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q02",
+        "query": "Книга о том как найти смысл и цель в жизни",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "38",
+          "10",
+          "1",
+          "21",
+          "40",
+          "31",
+          "18",
+          "2",
+          "13",
+          "7"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "category": "meaning",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q03",
+        "query": "Хочу читать про духовный путь монаха",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "1",
+          "38",
+          "6",
+          "4",
+          "18",
+          "39",
+          "21",
+          "2",
+          "3",
+          "11"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "spirituality",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q04",
+        "query": "Книга про внутренние перемены и трансформацию личности",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "1",
+          "38",
+          "21",
+          "7",
+          "50",
+          "24",
+          "39",
+          "33",
+          "25",
+          "14"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "self-help",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q05",
+        "query": "Что почитать про мудрость и философию жизни",
+        "gold_ids": [
+          "1"
+        ],
+        "retrieved_ids": [
+          "31",
+          "18",
+          "1",
+          "21",
+          "9",
+          "38",
+          "39",
+          "2",
+          "30",
+          "12"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "category": "philosophy",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q06",
+        "query": "Хочу книгу про управление временем и продуктивность",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "43",
+          "21",
+          "5",
+          "38",
+          "35",
+          "31",
+          "20",
+          "18",
+          "10",
+          "40"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "category": "productivity",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q07",
+        "query": "Ищу книгу о том как работать меньше но эффективнее",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "5",
+          "21",
+          "44",
+          "35",
+          "27",
+          "31",
+          "20",
+          "13",
+          "16",
+          "30"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "productivity",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q08",
+        "query": "Книга про удалённую работу и свободный образ жизни",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "44",
+          "35",
+          "6",
+          "5",
+          "10",
+          "1",
+          "21",
+          "31",
+          "28",
+          "20"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.25,
+        "category": "lifestyle",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q09",
+        "query": "Хочу научиться автоматизировать работу и освободить время",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "44",
+          "35",
+          "5",
+          "38",
+          "21",
+          "12",
+          "4",
+          "1",
+          "17",
+          "10"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "category": "productivity",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q10",
+        "query": "Книга для предпринимателя который хочет работать меньше",
+        "gold_ids": [
+          "5"
+        ],
+        "retrieved_ids": [
+          "5",
+          "29",
+          "21",
+          "35",
+          "6",
+          "10",
+          "1",
+          "27",
+          "44",
+          "17"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q11",
+        "query": "Хочу книгу про психологию влияния и убеждения",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "25",
+          "38",
+          "15",
+          "14",
+          "40",
+          "23",
+          "28",
+          "50",
+          "1",
+          "33"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q12",
+        "query": "Книга о том как люди принимают решения под влиянием других",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "25",
+          "4",
+          "14",
+          "1",
+          "15",
+          "20",
+          "39",
+          "40",
+          "16",
+          "21"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q13",
+        "query": "Ищу книгу про маркетинг и методы воздействия на покупателей",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "25",
+          "6",
+          "18",
+          "15",
+          "23",
+          "38",
+          "27",
+          "26",
+          "30",
+          "29"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "marketing",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q14",
+        "query": "Хочу понять почему люди соглашаются на что угодно",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "10",
+          "33",
+          "8",
+          "23",
+          "14",
+          "21",
+          "38",
+          "30",
+          "1",
+          "20"
+        ],
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "reciprocal_rank": 0.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q15",
+        "query": "Книга про социальное давление и принципы согласия",
+        "gold_ids": [
+          "25"
+        ],
+        "retrieved_ids": [
+          "25",
+          "44",
+          "4",
+          "18",
+          "38",
+          "30",
+          "40",
+          "39",
+          "15",
+          "31"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "social",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q16",
+        "query": "Хочу что-то про продуктивность или влияние",
+        "gold_ids": [
+          "5",
+          "25"
+        ],
+        "retrieved_ids": [
+          "13",
+          "31",
+          "25",
+          "44",
+          "40",
+          "18",
+          "10",
+          "22",
+          "27",
+          "35"
+        ],
+        "recall@5": 0.5,
+        "recall@10": 0.5,
+        "reciprocal_rank": 0.3333333333333333,
+        "category": "mixed",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q17",
+        "query": "Книга которая изменит мировоззрение и подход к жизни",
+        "gold_ids": [
+          "1",
+          "5"
+        ],
+        "retrieved_ids": [
+          "38",
+          "31",
+          "21",
+          "1",
+          "4",
+          "15",
+          "14",
+          "30",
+          "10",
+          "33"
+        ],
+        "recall@5": 0.5,
+        "recall@10": 0.5,
+        "reciprocal_rank": 0.25,
+        "category": "mixed",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q18",
+        "query": "Что почитать человеку который хочет изменить свою жизнь",
+        "gold_ids": [
+          "1",
+          "5"
+        ],
+        "retrieved_ids": [
+          "21",
+          "1",
+          "38",
+          "2",
+          "14",
+          "24",
+          "20",
+          "40",
+          "47",
+          "15"
+        ],
+        "recall@5": 0.5,
+        "recall@10": 0.5,
+        "reciprocal_rank": 0.5,
+        "category": "self-help",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q19",
+        "query": "Книга про психологию успеха и достижения целей",
+        "gold_ids": [
+          "1",
+          "25"
+        ],
+        "retrieved_ids": [
+          "49",
+          "38",
+          "18",
+          "15",
+          "47",
+          "21",
+          "40",
+          "1",
+          "39",
+          "13"
+        ],
+        "recall@5": 0.0,
+        "recall@10": 0.5,
+        "reciprocal_rank": 0.125,
+        "category": "psychology",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q20",
+        "query": "Хочу книгу про убеждение и достижение результата",
+        "gold_ids": [
+          "5",
+          "25"
+        ],
+        "retrieved_ids": [
+          "38",
+          "18",
+          "15",
+          "31",
+          "49",
+          "23",
+          "21",
+          "40",
+          "10",
+          "39"
+        ],
+        "recall@5": 0.0,
+        "recall@10": 0.0,
+        "reciprocal_rank": 0.0,
+        "category": "influence",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q21",
+        "query": "Хочу выработать полезные утренние привычки",
+        "gold_ids": [
+          "2"
+        ],
+        "retrieved_ids": [
+          "2",
+          "48",
+          "13",
+          "21",
+          "16",
+          "38",
+          "47",
+          "14",
+          "31",
+          "7"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "habits",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q22",
+        "query": "Книга про ритуалы и распорядок дня успешных людей",
+        "gold_ids": [
+          "2"
+        ],
+        "retrieved_ids": [
+          "2",
+          "18",
+          "48",
+          "47",
+          "39",
+          "1",
+          "20",
+          "10",
+          "16",
+          "23"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "habits",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q23",
+        "query": "Что почитать про биографию финансового мошенника",
+        "gold_ids": [
+          "3"
+        ],
+        "retrieved_ids": [
+          "3",
+          "12",
+          "11",
+          "34",
+          "14",
+          "23",
+          "6",
+          "1",
+          "21",
+          "32"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q24",
+        "query": "История успеха и падения человека с Уолл-стрит",
+        "gold_ids": [
+          "3"
+        ],
+        "retrieved_ids": [
+          "3",
+          "18",
+          "6",
+          "20",
+          "27",
+          "39",
+          "31",
+          "4",
+          "1",
+          "19"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q25",
+        "query": "Философский роман про свободу и капитализм",
+        "gold_ids": [
+          "4",
+          "8",
+          "9"
+        ],
+        "retrieved_ids": [
+          "35",
+          "4",
+          "1",
+          "18",
+          "31",
+          "6",
+          "38",
+          "21",
+          "3",
+          "11"
+        ],
+        "recall@5": 0.3333333333333333,
+        "recall@10": 0.3333333333333333,
+        "reciprocal_rank": 0.5,
+        "category": "philosophy",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q26",
+        "query": "Книга про объективизм и индивидуализм",
+        "gold_ids": [
+          "4",
+          "8",
+          "9"
+        ],
+        "retrieved_ids": [
+          "21",
+          "4",
+          "38",
+          "1",
+          "17",
+          "50",
+          "7",
+          "33",
+          "18",
+          "30"
+        ],
+        "recall@5": 0.3333333333333333,
+        "recall@10": 0.3333333333333333,
+        "reciprocal_rank": 0.5,
+        "category": "philosophy",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q27",
+        "query": "История создания известного спортивного бренда",
+        "gold_ids": [
+          "6"
+        ],
+        "retrieved_ids": [
+          "19",
+          "1",
+          "27",
+          "20",
+          "6",
+          "18",
+          "11",
+          "39",
+          "26",
+          "4"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.2,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q28",
+        "query": "Биография основателя Nike про путь предпринимателя",
+        "gold_ids": [
+          "6"
+        ],
+        "retrieved_ids": [
+          "6",
+          "11",
+          "29",
+          "19",
+          "27",
+          "35",
+          "20",
+          "37",
+          "21",
+          "1"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q29",
+        "query": "Хочу книгу которая поможет стать лучшей версией себя",
+        "gold_ids": [
+          "7",
+          "21"
+        ],
+        "retrieved_ids": [
+          "7",
+          "38",
+          "21",
+          "1",
+          "17",
+          "24",
+          "20",
+          "44",
+          "14",
+          "2"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "self-help",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q30",
+        "query": "Книга про мотивацию и преодоление себя",
+        "gold_ids": [
+          "7",
+          "10"
+        ],
+        "retrieved_ids": [
+          "21",
+          "38",
+          "7",
+          "50",
+          "10",
+          "17",
+          "40",
+          "24",
+          "1",
+          "18"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.3333333333333333,
+        "category": "motivation",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q31",
+        "query": "Что почитать про личные финансы и управление деньгами",
+        "gold_ids": [
+          "12",
+          "18"
+        ],
+        "retrieved_ids": [
+          "12",
+          "35",
+          "14",
+          "18",
+          "21",
+          "1",
+          "17",
+          "3",
+          "40",
+          "5"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "finance",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q32",
+        "query": "Хочу книгу про финансовое мышление богатых людей",
+        "gold_ids": [
+          "14",
+          "18"
+        ],
+        "retrieved_ids": [
+          "14",
+          "34",
+          "18",
+          "12",
+          "41",
+          "1",
+          "3",
+          "35",
+          "21",
+          "38"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "finance",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q33",
+        "query": "Книга Ричарда Брэнсона про бизнес и предпринимательство",
+        "gold_ids": [
+          "10",
+          "11"
+        ],
+        "retrieved_ids": [
+          "10",
+          "11",
+          "29",
+          "39",
+          "17",
+          "20",
+          "18",
+          "31",
+          "42",
+          "27"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q34",
+        "query": "Биография Брэнсона и история Virgin",
+        "gold_ids": [
+          "10",
+          "11"
+        ],
+        "retrieved_ids": [
+          "11",
+          "10",
+          "30",
+          "31",
+          "19",
+          "3",
+          "1",
+          "50",
+          "4",
+          "29"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q35",
+        "query": "Как научиться общаться и располагать людей к себе",
+        "gold_ids": [
+          "15"
+        ],
+        "retrieved_ids": [
+          "15",
+          "21",
+          "18",
+          "50",
+          "36",
+          "16",
+          "30",
+          "38",
+          "2",
+          "42"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "communication",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q36",
+        "query": "Книга Карнеги про дружбу и взаимоотношения",
+        "gold_ids": [
+          "15"
+        ],
+        "retrieved_ids": [
+          "15",
+          "1",
+          "39",
+          "50",
+          "30",
+          "28",
+          "8",
+          "31",
+          "38",
+          "10"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "communication",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q37",
+        "query": "Навыки эффективного человека и личная эффективность",
+        "gold_ids": [
+          "13",
+          "16"
+        ],
+        "retrieved_ids": [
+          "16",
+          "13",
+          "44",
+          "40",
+          "7",
+          "47",
+          "21",
+          "48",
+          "18",
+          "15"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "productivity",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q38",
+        "query": "Книга про менеджмент и управление командой",
+        "gold_ids": [
+          "20",
+          "22"
+        ],
+        "retrieved_ids": [
+          "20",
+          "18",
+          "39",
+          "22",
+          "15",
+          "48",
+          "10",
+          "26",
+          "19",
+          "27"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "management",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q39",
+        "query": "Хочу книгу про продажи и работу с клиентами",
+        "gold_ids": [
+          "23"
+        ],
+        "retrieved_ids": [
+          "23",
+          "29",
+          "6",
+          "10",
+          "38",
+          "15",
+          "27",
+          "1",
+          "42",
+          "17"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "sales",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q40",
+        "query": "Книга Батырева про опыт менеджера или продавца",
+        "gold_ids": [
+          "22",
+          "23",
+          "24"
+        ],
+        "retrieved_ids": [
+          "23",
+          "6",
+          "29",
+          "40",
+          "36",
+          "17",
+          "27",
+          "1",
+          "10",
+          "14"
+        ],
+        "recall@5": 0.3333333333333333,
+        "recall@10": 0.3333333333333333,
+        "reciprocal_rank": 1.0,
+        "category": "management",
+        "difficulty": "hard"
+      },
+      {
+        "query_id": "q41",
+        "query": "Хочу книгу про стратегию бизнеса и создание нового рынка",
+        "gold_ids": [
+          "26"
+        ],
+        "retrieved_ids": [
+          "26",
+          "29",
+          "18",
+          "27",
+          "17",
+          "31",
+          "10",
+          "20",
+          "6",
+          "38"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q42",
+        "query": "Как компании уходят от конкуренции и создают свою нишу",
+        "gold_ids": [
+          "26"
+        ],
+        "retrieved_ids": [
+          "26",
+          "11",
+          "44",
+          "20",
+          "19",
+          "29",
+          "6",
+          "21",
+          "4",
+          "27"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q43",
+        "query": "Биография Сэма Уолтона и история создания Walmart",
+        "gold_ids": [
+          "27"
+        ],
+        "retrieved_ids": [
+          "27",
+          "3",
+          "19",
+          "18",
+          "4",
+          "6",
+          "7",
+          "10",
+          "20",
+          "31"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q44",
+        "query": "Книга про розничную торговлю и успех американского бизнеса",
+        "gold_ids": [
+          "27"
+        ],
+        "retrieved_ids": [
+          "27",
+          "6",
+          "29",
+          "20",
+          "10",
+          "31",
+          "41",
+          "17",
+          "39",
+          "3"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "business",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q45",
+        "query": "Хочу книгу про привязанность и детскую психологию",
+        "gold_ids": [
+          "28"
+        ],
+        "retrieved_ids": [
+          "38",
+          "28",
+          "30",
+          "32",
+          "50",
+          "25",
+          "23",
+          "34",
+          "1",
+          "14"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.5,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q46",
+        "query": "Книга Петрановской про воспитание и отношения с детьми",
+        "gold_ids": [
+          "28"
+        ],
+        "retrieved_ids": [
+          "28",
+          "38",
+          "15",
+          "10",
+          "30",
+          "23",
+          "1",
+          "32",
+          "50",
+          "34"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q47",
+        "query": "Хочу книгу про построение системного бизнеса",
+        "gold_ids": [
+          "29"
+        ],
+        "retrieved_ids": [
+          "29",
+          "20",
+          "27",
+          "17",
+          "6",
+          "35",
+          "18",
+          "26",
+          "31",
+          "36"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "management",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q48",
+        "query": "Как выстроить бизнес-процессы и управлять компанией",
+        "gold_ids": [
+          "29"
+        ],
+        "retrieved_ids": [
+          "20",
+          "29",
+          "10",
+          "26",
+          "27",
+          "36",
+          "44",
+          "19",
+          "35",
+          "17"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.5,
+        "category": "management",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q49",
+        "query": "Книга про отношения мужчин и женщин и психологию пары",
+        "gold_ids": [
+          "30",
+          "32"
+        ],
+        "retrieved_ids": [
+          "30",
+          "38",
+          "32",
+          "28",
+          "25",
+          "39",
+          "1",
+          "50",
+          "8",
+          "18"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q50",
+        "query": "Хочу понять разницу в мышлении мужчин и женщин",
+        "gold_ids": [
+          "30"
+        ],
+        "retrieved_ids": [
+          "30",
+          "18",
+          "38",
+          "32",
+          "8",
+          "35",
+          "21",
+          "14",
+          "50",
+          "25"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q51",
+        "query": "Биография Генри Форда и история автомобильной промышленности",
+        "gold_ids": [
+          "31"
+        ],
+        "retrieved_ids": [
+          "31",
+          "19",
+          "11",
+          "1",
+          "4",
+          "27",
+          "21",
+          "3",
+          "6",
+          "35"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q52",
+        "query": "Книга про промышленность и философию труда от великого предпринимателя",
+        "gold_ids": [
+          "31"
+        ],
+        "retrieved_ids": [
+          "31",
+          "6",
+          "20",
+          "29",
+          "18",
+          "10",
+          "27",
+          "39",
+          "1",
+          "19"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "biography",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q53",
+        "query": "Хочу книгу про силу подсознания и позитивное мышление",
+        "gold_ids": [
+          "33"
+        ],
+        "retrieved_ids": [
+          "33",
+          "18",
+          "40",
+          "1",
+          "50",
+          "38",
+          "21",
+          "2",
+          "13",
+          "39"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "self-help",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q54",
+        "query": "Как использовать силу мысли для достижения целей",
+        "gold_ids": [
+          "33"
+        ],
+        "retrieved_ids": [
+          "40",
+          "14",
+          "13",
+          "33",
+          "15",
+          "18",
+          "50",
+          "44",
+          "21",
+          "37"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 0.25,
+        "category": "self-help",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q55",
+        "query": "Книга Кийосаки про инвестиции и финансовую свободу",
+        "gold_ids": [
+          "34",
+          "35",
+          "39"
+        ],
+        "retrieved_ids": [
+          "35",
+          "18",
+          "39",
+          "34",
+          "21",
+          "12",
+          "3",
+          "1",
+          "17",
+          "31"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "finance",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q56",
+        "query": "Хочу понять разницу между активами и пассивами в личных финансах",
+        "gold_ids": [
+          "34",
+          "35"
+        ],
+        "retrieved_ids": [
+          "35",
+          "18",
+          "12",
+          "21",
+          "30",
+          "16",
+          "31",
+          "34",
+          "14",
+          "13"
+        ],
+        "recall@5": 0.5,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "finance",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q57",
+        "query": "Книга про силу воли и самоконтроль",
+        "gold_ids": [
+          "40"
+        ],
+        "retrieved_ids": [
+          "40",
+          "18",
+          "38",
+          "21",
+          "1",
+          "50",
+          "39",
+          "7",
+          "30",
+          "24"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q58",
+        "query": "Как развить дисциплину и управлять своими желаниями",
+        "gold_ids": [
+          "40"
+        ],
+        "retrieved_ids": [
+          "40",
+          "18",
+          "47",
+          "38",
+          "21",
+          "48",
+          "13",
+          "10",
+          "7",
+          "15"
+        ],
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "reciprocal_rank": 1.0,
+        "category": "psychology",
+        "difficulty": "medium"
+      },
+      {
+        "query_id": "q59",
+        "query": "Хочу книгу Трейси про управление временем и эффективность",
+        "gold_ids": [
+          "43",
+          "44",
+          "48",
+          "49",
+          "50"
+        ],
+        "retrieved_ids": [
+          "43",
+          "48",
+          "44",
+          "49",
+          "31",
+          "10",
+          "5",
+          "16",
+          "39",
+          "40"
+        ],
+        "recall@5": 0.8,
+        "recall@10": 0.8,
+        "reciprocal_rank": 1.0,
+        "category": "productivity",
+        "difficulty": "easy"
+      },
+      {
+        "query_id": "q60",
+        "query": "Как перестать откладывать дела и начать действовать",
+        "gold_ids": [
+          "44",
+          "48",
+          "50"
+        ],
+        "retrieved_ids": [
+          "10",
+          "13",
+          "21",
+          "5",
+          "47",
+          "44",
+          "39",
+          "2",
+          "27",
+          "20"
+        ],
+        "recall@5": 0.0,
+        "recall@10": 0.3333333333333333,
+        "reciprocal_rank": 0.16666666666666666,
+        "category": "productivity",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  "by_category": [
+    {
+      "category": "biography",
+      "num_queries": 8,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 0.9062
+    },
+    {
+      "category": "business",
+      "num_queries": 5,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 1.0
+    },
+    {
+      "category": "communication",
+      "num_queries": 2,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 1.0
+    },
+    {
+      "category": "finance",
+      "num_queries": 4,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 1.0
+    },
+    {
+      "category": "habits",
+      "num_queries": 2,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 1.0
+    },
+    {
+      "category": "influence",
+      "num_queries": 1,
+      "avg_recall5": 0.0,
+      "avg_recall10": 0.0,
+      "avg_mrr": 0.0
+    },
+    {
+      "category": "lifestyle",
+      "num_queries": 1,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 0.3333
+    },
+    {
+      "category": "management",
+      "num_queries": 4,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 0.8333
+    },
+    {
+      "category": "marketing",
+      "num_queries": 1,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 1.0
+    },
+    {
+      "category": "meaning",
+      "num_queries": 1,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 0.5
+    },
+    {
+      "category": "mixed",
+      "num_queries": 2,
+      "avg_recall5": 0.25,
+      "avg_recall10": 0.5,
+      "avg_mrr": 0.3125
+    },
+    {
+      "category": "motivation",
+      "num_queries": 1,
+      "avg_recall5": 0.5,
+      "avg_recall10": 1.0,
+      "avg_mrr": 0.5
+    },
+    {
+      "category": "philosophy",
+      "num_queries": 3,
+      "avg_recall5": 0.6667,
+      "avg_recall10": 0.7778,
+      "avg_mrr": 0.3194
+    },
+    {
+      "category": "productivity",
+      "num_queries": 6,
+      "avg_recall5": 0.8556,
+      "avg_recall10": 0.9444,
+      "avg_mrr": 0.7083
+    },
+    {
+      "category": "psychology",
+      "num_queries": 10,
+      "avg_recall5": 0.8,
+      "avg_recall10": 0.9,
+      "avg_mrr": 0.7611
+    },
+    {
+      "category": "sales",
+      "num_queries": 1,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 1.0
+    },
+    {
+      "category": "self-help",
+      "num_queries": 6,
+      "avg_recall5": 0.9167,
+      "avg_recall10": 0.9167,
+      "avg_mrr": 0.7833
+    },
+    {
+      "category": "social",
+      "num_queries": 1,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 1.0
+    },
+    {
+      "category": "spirituality",
+      "num_queries": 1,
+      "avg_recall5": 1.0,
+      "avg_recall10": 1.0,
+      "avg_mrr": 1.0
+    }
+  ],
+  "by_difficulty": [
+    {
+      "difficulty": "easy",
+      "num_queries": 29,
+      "avg_recall5": 0.9586,
+      "avg_recall10": 1.0,
+      "avg_mrr": 0.8688
+    },
+    {
+      "difficulty": "hard",
+      "num_queries": 6,
+      "avg_recall5": 0.5833,
+      "avg_recall10": 0.7222,
+      "avg_mrr": 0.625
+    },
+    {
+      "difficulty": "medium",
+      "num_queries": 25,
+      "avg_recall5": 0.8533,
+      "avg_recall10": 0.8867,
+      "avg_mrr": 0.7247
+    }
+  ]
+}

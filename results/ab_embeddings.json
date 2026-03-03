@@ -1,0 +1,14 @@
+{
+  "MiniLM": {
+    "Recall@5": 0.755,
+    "Recall@10": 0.8306,
+    "MRR": 0.6731,
+    "n_queries": 60
+  },
+  "E5-large": {
+    "Recall@5": 0.8772,
+    "Recall@10": 0.925,
+    "MRR": 0.7844,
+    "n_queries": 60
+  }
+}
