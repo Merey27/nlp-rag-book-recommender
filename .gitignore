@@ -1,18 +1,29 @@
 # Artifacts — ignore heavy/personal subfolders, keep specific ones
-artifacts/text_raw/
-artifacts/text_clean/
-artifacts/section_summaries/
+artifacts/text_raw/*
+!artifacts/text_raw/.gitkeep
+!artifacts/text_raw/1.txt
+artifacts/text_clean/*
+!artifacts/text_clean/.gitkeep
+!artifacts/text_clean/1.txt
+artifacts/section_summaries/*
+!artifacts/section_summaries/.gitkeep
+!artifacts/section_summaries/1.json
 
-# chunks folder — keep folder, ignore contents
-artifacts/chunks/*.jsonl
+# chunks folder — keep folder, ignore contents (show book 1 as example)
+artifacts/chunks/*
+!artifacts/chunks/.gitkeep
+!artifacts/chunks/1.jsonl
 
-# micro_summaries folder — keep folder, ignore contents
-artifacts/micro_summaries/*.jsonl
+# micro_summaries folder — keep folder, ignore contents (show book 1 as example)
+artifacts/micro_summaries/*
+!artifacts/micro_summaries/.gitkeep
+!artifacts/micro_summaries/1.jsonl
 
-
-# PDFs (copyright)
+# PDFs (copyright) — keep local_pdfs folder structure only
 *.pdf
-local_pdfs/
+local_pdfs/*
+!local_pdfs/.gitkeep
+
 
 # Secrets
 .env
