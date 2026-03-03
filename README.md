@@ -136,14 +136,28 @@ python -m eval.plot_results
 │   └── plot_results.py     # Generate evaluation charts
 ├── results/
 │   ├── figures/            # Charts (PNG)
-│   ├── ab_embeddings.json  # A/B test results
+│   │   ├── recall_by_category.png
+│   │   ├── topk_vs_mmr.png
+│   │   ├── topk_vs_mmr_diversity.png
+│   │   ├── ab_model_comparison.png
+│   │   ├── recall_curve.png
+│   │   └── recall_by_difficulty.png
+│   ├── ab_embeddings.json
 │   ├── retrieval_evaluation.json
+│   ├── diversity_analysis.md
 │   └── metrics_per_query.csv
 ├── artifacts/
-│   ├── bookcards.json      # 50 BookCards (GPT-4o-mini generated)
-│   ├── index/              # FAISS index (dim=1024, 50 vectors)
-│   ├── chunks/             # Chunked texts (gitignored)
-│   └── micro_summaries/    # Per-chunk summaries (gitignored)
+│   ├── bookcards.json          # All 50 BookCards (GPT-4o-mini generated)
+│   ├── index/                  # FAISS index (dim=1024, 50 vectors)
+│   │   ├── faiss.index
+│   │   ├── id_mapping.pkl
+│   │   └── metadata.json
+│   ├── text_raw/1.txt          # Sample: raw extracted PDF text
+│   ├── text_clean/1.txt        # Sample: cleaned text
+│   ├── chunks/1.jsonl          # Sample: chunked text
+│   ├── micro_summaries/1.jsonl # Sample: per-chunk LLM summaries
+│   └── section_summaries/1.json# Sample: section-level summaries
+├── local_pdfs/             # Place your PDF files here (gitignored)
 ├── books_registry.csv      # 50 books metadata
 ├── requirements.txt
 └── .gitignore
